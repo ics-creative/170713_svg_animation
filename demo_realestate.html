@@ -19,7 +19,7 @@
       body {
         margin: 0;
         font-family: sans-serif;
-        background-color: #0accf8;
+        background-color: #146c80;
         color: #fff;
 
         > section,
@@ -35,6 +35,21 @@
       h1,
       p {
         margin-bottom: 20px;
+      }
+
+      /* アニメーションを再生し直すボタン */
+      .reload-button {
+        position: fixed;
+        inset: 1rem 1rem auto auto;
+        z-index: 1;
+        padding: 0.65em 1em;
+        border: 0;
+        border-radius: 999px;
+        background-color: #fff;
+        box-shadow: 0 0.25rem 0.75rem #0037444d;
+        color: #146c80;
+        cursor: pointer;
+        font: 700 0.875rem/1 sans-serif;
       }
 
       /* 町の線画は約2秒で描き、完了後に塗りを表示する */
@@ -145,7 +160,7 @@
         max-width: 1024px;
 
         .st0 {
-          fill: #0accf8;
+          fill: #146c80;
         }
 
         .st1 {
@@ -204,12 +219,12 @@
 
       #map {
         .st0 {
-          fill: #a9edfd;
+          fill: #a8cfd6;
         }
 
         .st1 {
           fill: none;
-          stroke: #0accf8;
+          stroke: #146c80;
           stroke-width: 15;
           stroke-miterlimit: 10;
         }
@@ -246,7 +261,7 @@
 
         .st6 {
           fill: none;
-          stroke: #0accf8;
+          stroke: #146c80;
           stroke-width: 9;
           stroke-miterlimit: 10;
         }
@@ -290,6 +305,9 @@
     </style>
   </head>
   <body>
+    <!-- ページを再読み込みして、アニメーションを最初から再生する -->
+    <button class="reload-button" type="button" onclick="location.reload()">Reload</button>
+
     <!-- 町の紹介文 -->
     <section>
       <h1>A momentary happiness there</h1>
