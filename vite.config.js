@@ -2,7 +2,6 @@ import { defineConfig } from "vite";
 
 export default defineConfig({
   build: {
-    outDir: "docs",
     rollupOptions: {
       input: [
         "index.html",
@@ -15,5 +14,5 @@ export default defineConfig({
     },
     minify: false,
   },
-  base: process.env.BASE_PATH ? "/svg_lesson/" : "./",
+  base: "./",
 });
