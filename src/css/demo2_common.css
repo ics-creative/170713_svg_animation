@@ -64,6 +64,7 @@ body {
         animation-duration: var(--animate-time);
         animation-fill-mode: forwards;
 
+        --particle-index: sibling-index();
         --angle-seed: calc(mod(var(--particle-index) * 137, 360)); /* パーティクルの角度の種を計算 */
         --radius-seed: calc(mod(var(--particle-index) * 161, 100)); /* パーティクルの半径の種を計算 */
 
@@ -86,49 +87,6 @@ body {
 
         --target-x: calc(var(--eff-final-r) * cos(var(--angle))); /* パーティクルの目標X座標を計算 */
         --target-y: calc(var(--eff-final-r) * sin(var(--angle))); /* パーティクルの目標Y座標を計算 */
-      }
-
-      circle:nth-child(1) {
-        --particle-index: 1;
-      }
-      circle:nth-child(2) {
-        --particle-index: 2;
-      }
-      circle:nth-child(3) {
-        --particle-index: 3;
-      }
-      circle:nth-child(4) {
-        --particle-index: 4;
-      }
-      circle:nth-child(5) {
-        --particle-index: 5;
-      }
-      circle:nth-child(6) {
-        --particle-index: 6;
-      }
-      circle:nth-child(7) {
-        --particle-index: 7;
-      }
-      circle:nth-child(8) {
-        --particle-index: 8;
-      }
-      circle:nth-child(9) {
-        --particle-index: 9;
-      }
-      circle:nth-child(10) {
-        --particle-index: 10;
-      }
-      circle:nth-child(11) {
-        --particle-index: 11;
-      }
-      circle:nth-child(12) {
-        --particle-index: 12;
-      }
-      circle:nth-child(13) {
-        --particle-index: 13;
-      }
-      circle:nth-child(14) {
-        --particle-index: 14;
       }
     }
   }
