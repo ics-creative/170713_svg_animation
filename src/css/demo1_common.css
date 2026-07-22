@@ -24,9 +24,6 @@ body {
   }
 
   &:hover {
-    .border {
-      stroke: #890a0c; /* 各ボーダーは、ホバー時に茶色に変更する */
-    }
     /* 1本目のボーダーは、ホバー時に回転させる */
     .border1 {
       transform: translateY(0px) rotate(45deg);

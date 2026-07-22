@@ -74,7 +74,7 @@
       #mapPin > path {
         stroke-dasharray: 1;
         stroke-dashoffset: 1;
-        animation: drawLine var(--draw-duration) linear var(--draw-delay, 0s) forwards;
+        animation: drawLine var(--draw-duration) ease var(--draw-delay, 0s) forwards;
       }
 
       /* SVG内の並び順に応じて各線の描画開始を少しずつ遅らせる */
@@ -89,8 +89,8 @@
       #mapPin > path:not(.visible) {
         fill-opacity: 0;
         animation:
-          drawLine var(--draw-duration) linear var(--draw-delay, 0s) forwards,
-          revealFill var(--fill-duration) linear var(--fill-delay) forwards;
+          drawLine var(--draw-duration) ease var(--draw-delay, 0s) forwards,
+          revealFill var(--fill-duration) ease var(--fill-delay) forwards;
       }
 
       /* 地図の完成に合わせ、ピンを上方から着地点へ落下させる */
@@ -101,8 +101,8 @@
         offset-distance: 0%;
         offset-rotate: 0deg;
         /* 移動はピン上部の円の中心、伸縮はピン先端を基準にする */
-        offset-anchor: 462.5px 193.3px;
-        transform-origin: 462.5px 381.5px;
+        offset-anchor: 463px 193px;
+        transform-origin: 463px 382px;
         /* 1本のlinear()で座標の行き過ぎと縦横比の反動を同時に作る */
         animation: dropMapPin 0.7s
           linear(
@@ -306,7 +306,7 @@
   </head>
   <body>
     <!-- ページを再読み込みして、アニメーションを最初から再生する -->
-    <button class="reload-button" type="button" onclick="location.reload()">Reload</button>
+    <button class="reload-button" type="button" onclick="location.reload()">Replay</button>
 
     <!-- 町の紹介文 -->
     <section>
